@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Estatísticas e gráficos reais sobre o avanço do desmatamento.">
+    <title>Dados e Gráficos | TerraViva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js para renderizar os gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">TerraViva</a>
+            <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menu" role="button" tabindex="0">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="dados.html" class="active">Dados e Gráficos</a></li>
+                <li><a href="noticias.html">Notícias e Relatos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container text-center">
+            <h1 class="animate-fade-in-up">Os Números da Destruição</h1>
+            <p class="subtitle animate-fade-in-up delay-1">Gráficos e estatísticas baseados em dados reais do INPE e
+                MapBiomas.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section reveal">
+            <div class="container">
+                <h2>Desmatamento na Amazônia Legal (km²)</h2>
+                <p class="text-center lead-text" style="margin-bottom: 3rem;">Apesar de algumas quedas recentes devido a
+                    fiscalização, a perda histórica de área verde é alarmante. A Amazônia se aproxima perigosamente de
+                    um ponto de não-retorno (tipping point), onde a floresta não conseguirá mais se sustentar.</p>
+                <div class="chart-container">
+                    <canvas id="amazonChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark-bg reveal">
+            <div class="container">
+                <div class="grid"
+                    style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: center; gap: 4rem;">
+                    <div>
+                        <h2 style="text-align: left;">O que mais destrói a floresta?</h2>
+                        <p class="lead-text" style="text-align: left; margin: 0;">A expansão desordenada da
+                            <strong>agropecuária</strong>, impulsionada pela criação de gado e grandes monoculturas, é
+                            responsável por cerca de 80% do desmatamento no Brasil. O garimpo ilegal, a extração de
+                            madeira predatória e a grilagem de terras públicas agravam ainda mais esse cenário
+                            devastador.
+                        </p>
+                    </div>
+                    <div class="chart-container" style="margin: 0 auto;">
+                        <canvas id="causesChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Informações sobre o Desmatamento. Desenvolvido para promover a conscientização ambiental.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
